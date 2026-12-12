@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 0049af2dc98d8a1408ab58acfd6152bf
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - sharkPrefab: {fileID: 7795554648897588071, guid: 10f7407ef540258469408fc3f932ef30, type: 3}
+  - goldPrefab: {fileID: 3885781165242978160, guid: 8e12aded475099741904cde28447d4b2, type: 3}
+  - oxygenPrefab: {fileID: 3885781165242978160, guid: 43bdf76d3dfd61b4b82662c4bda78dcb, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
